@@ -20,6 +20,7 @@ I aim to utilise more advanced python syntax and features that not only make the
 - [ ] Generators
 
 ### Use Iterative over Recursive Solutions
+
 While recursive solutions, especially for Dynamic Programming and Graph problems, are easier to formulate and conceptualise, iterative solutions are often more efficient.
 
 Hence, one motivation for this challenge is to try to come up with the iterative version for any recurisve solution that I came up with initially.
@@ -29,4 +30,11 @@ Hence, one motivation for this challenge is to try to come up with the iterative
 Finally, while controversial, I intend to include as much type information as possible in my solution to improve readability and help me identify problems earlier. This is to contribute to my mastery of Python as a language.
 
 ## Learning Points
-\<to populate over time>
+
+### Python Strings are Iterable
+
+Today I learnt that Strings in Python are iterable. Hence, they can be iterated over using a for loop, and they can be passed into `sorted` function which outputs a new string where the characters of the original string is now in sorted order.
+
+### Python sort methods uses TimSort
+
+I also learnt that Python `sorted` helper function uses [TimSort](https://en.wikipedia.org/wiki/Timsort) under the hood, which is a hybrid of insertion sort and merge sort.
