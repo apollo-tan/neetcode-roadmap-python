@@ -1,6 +1,7 @@
 class Solution:
     def twoSum(self, nums: List[int], target: int) -> List[int]:
-        # HashMap Method: Cache the target value, followed by its index
+        # HashMap Method: Cache the current value, followed by its index
+        # This allows O(1) index lookup given a particular num
 
         # Step 1: Create the HashMap
         # Use dictionary comprenhension!
