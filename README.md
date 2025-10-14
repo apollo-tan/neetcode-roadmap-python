@@ -14,10 +14,11 @@ We'll tackle each topic in the roadmap following topological order.
 
 I aim to utilise more advanced python syntax and features that not only make the code cleaner and more concise, but occasionally more efficient as well. This includes 
 
-- [ ] List Comprehension
+- [ ] List, Diciontary and Set Comprehensions
 - [ ] Lambda Expressions
 - [ ] Multiple Assignments
-- [ ] Generators
+- [ ] Generator Expressions
+- [ ] `@cache` decorator for memoisation
 
 ### Use Iterative over Recursive Solutions
 
@@ -37,4 +38,24 @@ Today I learnt that Strings in Python are iterable. Hence, they can be iterated 
 
 ### Python sort methods uses TimSort
 
-I also learnt that Python `sorted` helper function uses [TimSort](https://en.wikipedia.org/wiki/Timsort) under the hood, which is a hybrid of insertion sort and merge sort.
+I also learnt that Python `sorted` helper function uses [TimSort](https://en.wikipedia.org/wiki/Timsort) under the hood, which is a hybrid of insertion sort + merge sort, and has an average time complexity of O(nlogn).
+
+### Python Dictionary Comprehensions
+
+Today (14 October 2025) I learnt how to use Dictionary Comprehensions for the first time while attempting the [Two Sum](https://leetcode.com/problems/two-sum/) problem on LeetCode. 
+
+Instead of doing the following: 
+
+```python
+num_map = {}
+for index, num in enumerate(nums):
+    num_map[num] =  index
+```
+
+I decided to be more fancy and did this instead:
+
+```python
+num_map = {num: index for index, num in enumerate(nums)}
+```
+
+Isn't this one-liner alternative so much neater and more concise?
