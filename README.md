@@ -59,3 +59,28 @@ num_map = {num: index for index, num in enumerate(nums)}
 ```
 
 Isn't this one-liner alternative so much neater and more concise?
+
+### Default Dictionary
+
+While attempting the [Group Anagrams](https://leetcode.com/problems/group-anagrams/) problem, 
+I had a refresher on what `defaultdict` does and how to use it.
+
+First, as defaultdict is not available automatically, we must import it from the `collections` module.
+```python
+from collections import defaultdict
+```
+
+Next, we instantiate a defaultdict by passing in the default factory (a callable that will be called to retrive the default value to be assigned to a new key when an attempt to access it is made) as the only constructor argument.
+
+```python
+anagram_grps = defaultdict(list)
+```
+
+#### Accessing Values of Dictionary as List
+Calling he `.values()` method actually returns a `dict_values` object which provides a dynamic view of the values in a dictionary. It is NOT a list, and is hence NOT subscriptable. Instead, it's an iterable. Therefore, if we need to return the values of the dictionary as a list, we first need to convert it using the `list()` constructor, which effectively accepts an iterable as input..
+
+```python
+return anagram_grps.values() # ❌ wrong, returns a `dict_view` 
+
+return list(anagram_grps.values()) # ✅ correct, returns a list
+```
